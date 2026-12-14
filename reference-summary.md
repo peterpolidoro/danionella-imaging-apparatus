@@ -21,10 +21,7 @@ In this repository:
 | Item | What it is |
 |---|---|
 | `papers/dmm049753.pdf` | **Target design.** Lam 2022, *Disease Models & Mechanisms* 15:dmm049753, doi 10.1242/dmm.049753. Open access, CC BY 4.0. Fig. 1 (page 2) is the only figure of the hardware. |
-| `papers/2025.05.13.653880v2.full.pdf` | Later preprint from the same lab: Misyuk et al., bioRxiv, doi 10.1101/2025.05.13.653880, version posted 2025-12-31. Uses the same chamber. All rights reserved. |
-| `papers/nprot.2015.130.pdf` | **Original intubation chamber.** Xu, Volkery and Siekmann 2015, *Nature Protocols* 10:2064, doi 10.1038/nprot.2015.130. Machined chamber for an upright microscope, with dimensions. All rights reserved. |
 | `papers/ANSI_SLAS_1-2004_…` to `4-2004_…`, `ASNI_SLAS_6-…` | ANSI/SLAS microplate standards: footprint, height, bottom outside flange, well positions, well bottom elevation. |
-| `papers/fig1.jpeg` | A 256 × 256 pixel thumbnail of Lam's Fig. 1. Too small to measure from. |
 | `models/zebrafish-intubation-chamber/intubation_chamber.stl` | Castranova chamber for a Tokai Hit INUB-TIZB heated stage. ASCII STL, 624 triangles. NIH 3D entry 3DPX-016689, CC BY. |
 | `models/zebrafish-intubation-chamber/96w_Intubation_chamber.stl` | Same chamber with four arms for a 96-well plate holder. Binary STL, 704 triangles. Same entry. |
 | `models/kirigami/Danionella SylGard Mold.stl`, `Mount.stl` | Mold and layout model from the kirigami restraint protocol (section 5.2). CC BY. |
@@ -34,7 +31,14 @@ Read but not kept in the repository:
 - **Castranova et al. 2022**, *Development* 149:dev199667, doi 10.1242/dev.199667, and its
   supplement. The adult zebrafish chamber that Lam says informed the Danionella design. Not
   open access. Its model files are at <https://3d.nih.gov/discover/3dpx-016689>.
+- **Misyuk et al. 2025**, bioRxiv, doi 10.1101/2025.05.13.653880, version 2 posted
+  2025-12-31. Later preprint from Lam's lab using the same chamber (section 3.9). All rights
+  reserved.
+- **Xu, Volkery and Siekmann 2015**, *Nature Protocols* 10:2064, doi 10.1038/nprot.2015.130.
+  The original intubation chamber, with dimensions (section 5.3). All rights reserved.
 - **Akbari et al. 2022** and the **kirigami protocol** text (section 5).
+- **The journal's PowerPoint download of Lam's Fig. 1.** It holds the same 1320 × 1604 pixel
+  image as the PDF, identical pixel for pixel, plus the caption. Nothing new.
 
 Not available:
 
@@ -491,9 +495,9 @@ The protocol text says the feet go "~2 mm apart"; the layout model has 2.5 mm.
 
 ### 5.3 Xu, Volkery and Siekmann 2015
 
-*Nature Protocols* 10:2064, doi 10.1038/nprot.2015.130, in `papers/nprot.2015.130.pdf`. The
-original intubation method, for adult zebrafish of 2.5–4 cm on an upright confocal. All points
-[stated]; the dimensions are from its Fig. 2.
+*Nature Protocols* 10:2064, doi 10.1038/nprot.2015.130. The original intubation method, for
+adult zebrafish of 2.5–4 cm on an upright confocal. All points [stated]; the dimensions are
+from its Fig. 2.
 
 - **Chamber.** Machined from Perspex on a CNC machine. Outside 92 × 45 mm, inside 76 × 41 mm.
   The side view marks heights of 18, 15 and 13 mm. A removable divider, 80 × 15 mm, splits it
@@ -646,19 +650,18 @@ For the researcher:
 ## 10. Sources still worth obtaining
 
 The published record is now largely exhausted: the 2025 preprint, the Xu protocol, the plate
-standards and the kirigami files have all been read. What remains, in rough order of value:
+standards and the kirigami files have all been read. Lam's Fig. 1 cannot be had at higher
+resolution: the journal's slide download holds the same 1320 × 1604 pixel image as the PDF, so
+the photo estimates in section 3.6 are as good as the published figure allows. What remains,
+in rough order of value:
 
-1. **Fig. 1 of Lam 2022 at full resolution.** The copy embedded in the PDF is 1320 × 1604
-   pixels, and `papers/fig1.jpeg` is a 256 × 256 thumbnail. On the journal page
-   (<https://doi.org/10.1242/dmm.049753>) look for a "View large" or "Download slide" link. It
-   only helps if it is larger than the PDF copy.
-2. **Once the microscope is known:** the maker's drawing of the stage insert, and the working
+1. **Once the microscope is known:** the maker's drawing of the stage insert, and the working
    distance and nose diameter of each objective to be used.
-3. **The material data sheet and safety data sheet for VisiJet M3-X**, and for whatever
+2. **The material data sheet and safety data sheet for VisiJet M3-X**, and for whatever
    material we print in.
-4. **Supplementary Fig. 1 of Xu 2015**, the wiring plan for the vacuum pressure switch, if we
+3. **Supplementary Fig. 1 of Xu 2015**, the wiring plan for the vacuum pressure switch, if we
    want that fail-safe.
-5. **Supplementary figures of Akbari 2022** (S1–S4), which may show their mounting.
+4. **Supplementary figures of Akbari 2022** (S1–S4), which may show their mounting.
 
 ## 11. How the numbers were obtained
 
